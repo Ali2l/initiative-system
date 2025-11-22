@@ -1,0 +1,35 @@
+from enum import Enum
+
+
+class UserRole(str, Enum):
+    END_USER = "END_USER"
+    SDAIA_REVIEWER = "SDAIA_REVIEWER"
+    SERVICE_PROVIDER = "SERVICE_PROVIDER"
+
+
+class OrganizationType(str, Enum):
+    GOVERNMENT = "GOVERNMENT"
+    SERVICE_PROVIDER = "SERVICE_PROVIDER"
+
+
+class ProposalStatus(str, Enum):
+    DRAFT = "DRAFT"
+    SUBMITTED = "SUBMITTED"
+    UNDER_REVIEW = "UNDER_REVIEW"
+    ASSIGNED_TO_SDAIA = "ASSIGNED_TO_SDAIA"
+    SENT_TO_PROVIDERS = "SENT_TO_PROVIDERS"
+    PROPOSALS_RECEIVED = "PROPOSALS_RECEIVED"
+    AWARDED = "AWARDED"
+    CLOSED = "CLOSED"
+
+
+class RoutingDecision(str, Enum):
+    SDAIA_INTERNAL = "SDAIA_INTERNAL"
+    SERVICE_PROVIDERS = "SERVICE_PROVIDERS"
+
+
+class ProviderProposalStatus(str, Enum):
+    DRAFT = "DRAFT"
+    SUBMITTED = "SUBMITTED"
+    AWARDED = "AWARDED"
+    NOT_SELECTED = "NOT_SELECTED"
